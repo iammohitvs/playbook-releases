@@ -2,6 +2,25 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.3.2 - 2026-12-22
+
+### New
+
+- Today's tasks in the menu bar. Click the Playbook icon at the top of your screen to
+  see what is due today and tick it off, without opening the app.
+- From 0.3.1: make everything bigger or smaller with ⌘ and plus or minus.
+
+### Fixed
+
+- Reminders with more to show no longer drift up the screen.
+
+## 0.3.1 - 2026-12-22
+
+### New
+
+- Make everything bigger or smaller with ⌘ and plus or minus. ⌘0 goes back to
+  normal, and Playbook remembers the size.
+
 ## 0.3.0 - 2026-12-22
 
 ### New
