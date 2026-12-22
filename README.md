@@ -47,6 +47,8 @@ You only do this once for each version you install.
 
 Click to sign in and your browser opens GitHub. Approve it, then go back to Playbook. It only sees your public GitHub details, never your code.
 
+If your Mac then asks to let Playbook use your keychain, enter your Mac's password and click **Always Allow**. That is how it remembers you. [More about this](#questions).
+
 <p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
 
 ## Chapter Two: Writing things down
@@ -116,7 +118,10 @@ Playbook works offline. Everything is saved on your Mac first, and catches up by
 ## Questions
 
 **How do I update?**
-Quit Playbook, download the newest version, and drag it into Applications again, replacing the old one. Your tasks stay. Your Mac may ask you to choose *Open Anyway* again, or to let Playbook read its saved sign-in.
+Quit Playbook, download the newest version, and drag it into Applications again, replacing the old one. Your tasks stay. Your Mac may ask you to choose *Open Anyway* again, and to let Playbook use your keychain (see below).
+
+**Why does it want to use my keychain?**
+The keychain is where your Mac keeps passwords safe, and Playbook keeps your sign-in there. A first installation usually doesn't ask. After an update, or if you have had Playbook before, your Mac may ask whether the new copy can use the old one's sign-in. If the message names Playbook and `com.playbook.desktop`, enter your Mac's password and click **Always Allow**. Playbook never sees that password.
 
 **Where are my tasks kept?**
 On your Mac, and on Playbook's server so they are there when you sign in on another Mac. They aren't shown to other people who use Playbook. They also aren't end-to-end encrypted, so don't keep passwords in them.
