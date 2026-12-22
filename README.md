@@ -49,6 +49,14 @@ Click to sign in and your browser opens GitHub. Approve it, then go back to Play
 
 If your Mac then asks to let Playbook use your keychain, enter your Mac's password and click **Always Allow**. That is how it remembers you. [More about this](#questions).
 
+### Your recovery key
+
+Playbook then shows you a **recovery key**. It is what keeps your tasks private: they are locked with it, and only you have it.
+
+**Save it somewhere safe, such as a password manager.** You will need it to open your tasks on another Mac. If you lose it and your Mac, nobody can get your tasks back.
+
+Type its last four characters to show you have it, and your playbook opens.
+
 <p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
 
 ## Chapter Two: Writing things down
@@ -122,14 +130,24 @@ Playbook looks for new versions by itself. When there is one, the gear at the bo
 
 If you have version 0.1.0, which has no gear, do it by hand once: quit Playbook, download the newest version, and drag it into Applications, replacing the old one.
 
+Once you have a recovery key, versions before 0.3.0 stop syncing until you update them. Nothing in them is lost.
+
 **Why does it want to use my keychain?**
-The keychain is where your Mac keeps passwords safe, and Playbook keeps your sign-in there. A first installation usually doesn't ask. After an update, or if you have had Playbook before, your Mac may ask whether the new copy can use the old one's sign-in. If the message names Playbook and `com.playbook.desktop`, enter your Mac's password and click **Always Allow**. Playbook never sees that password.
+The keychain is where your Mac keeps passwords safe, and Playbook keeps your sign-in and recovery key there. A first installation usually doesn't ask. After an update, or if you have had Playbook before, your Mac may ask whether the new copy can use the old one's sign-in. If the message names Playbook and `com.playbook.desktop`, enter your Mac's password and click **Always Allow**. Playbook never sees that password.
+
+**Who can read my tasks?**
+Only you. Titles, notes, comments, and the names of your categories and sections are locked on your Mac before they are sent anywhere, with a key that never leaves it. Not even the person who runs Playbook can read them.
+
+The server can still see dates, priorities, what is finished, and your public GitHub details, because it needs them to keep your Macs in step. The copy on your own Mac isn't locked, so look after your Mac's password.
+
+**What if I lose my recovery key?**
+If you still have Playbook on a Mac, open Settings and choose **Recovery key** to see it again. If you have lost both the key and every Mac that has it, your tasks can't be opened again by anyone.
 
 **Where are my tasks kept?**
-On your Mac, and on Playbook's server so they are there when you sign in on another Mac. They aren't shown to other people who use Playbook. They also aren't end-to-end encrypted, so don't keep passwords in them.
+On your Mac, and locked on Playbook's server so they are there when you sign in on another Mac.
 
 **What happens to tasks I delete?**
-They disappear from the app, but a hidden copy stays on the server.
+They disappear from the app, but a hidden copy stays on the server, locked like everything else.
 
 **How do I remove Playbook?**
 Quit it and drag it from Applications to the Trash.
