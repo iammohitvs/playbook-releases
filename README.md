@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="images/today.jpg" alt="The Today page, with overdue tasks, tasks due today and what is coming up" width="90%">
+  <img src="images/today.jpg" alt="The Today page, with one task First up, then what is overdue, due today and coming up" width="90%">
 </p>
 
 <p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
@@ -64,7 +64,7 @@ Type its last four characters to show you have it, and your playbook opens.
 Press <kbd>Q</kbd> anywhere and write the way you would say it. Playbook picks out the date, the priority and the category as you type.
 
 <p align="center">
-  <img src="images/writing.jpg" alt="Writing 'Call Mum every Sunday at 5pm p2 #home', with the date, priority and category picked out" width="70%">
+  <img src="images/writing.jpg" alt="Writing 'Call Mum every Sunday at 5pm p2 #home', with the date, priority and category picked out" width="55%">
 </p>
 
 | Write this | And you get |
@@ -84,16 +84,20 @@ Tasks can also have notes, comments, and smaller steps to tick off one at a time
 
 ## Chapter Three: Finding your place
 
-- **Today** shows what is due, what is overdue, and what is coming up.
-- **Upcoming** lays out a week at a time. Drag a task to another day to move it.
-- **Board** has columns that you name yourself, such as *Next up* or *Doing*. Drag tasks between them.
-- **Categories** are coloured ribbons for the parts of your life, such as Home or Work.
+- **Today** starts with one thing: **First up**. Finish it, put it off until tomorrow, or ask for something else. The rest of the day is underneath, with what is coming up beside it.
+- **Upcoming** is a diary, a week across two pages. Use the arrows to turn the page. If a day is very full, click **more** to open the whole day. Drag a task to another day to move it.
+- **Board** has tickets in columns that you name yourself, such as *Next up* or *Doing*. Drag them from one to another.
+- **Categories**, such as Home or Work, are in the row under the tabs. Each has its own colour and page. Drop a task on one to file it there.
 
 <p align="center">
-  <img src="images/board.jpg" alt="The Board, with tasks sorted into sections" width="90%">
+  <img src="images/upcoming.jpg" alt="Upcoming, a week across two pages, with the right-hand page turning" width="90%">
 </p>
 
-At night, the moon at the bottom of the sidebar turns the pages dark.
+<p align="center">
+  <img src="images/board.jpg" alt="The Board, with tickets in columns" width="90%">
+</p>
+
+At night, the moon at the top right turns the pages dark.
 
 Too small, or too big? Press <kbd>⌘</kbd> and <kbd>+</kbd> or <kbd>−</kbd> to change the size of everything.
 
@@ -133,9 +137,9 @@ Playbook works offline. Everything is saved on your Mac first, and catches up by
 ## Questions
 
 **How do I update?**
-Playbook looks for new versions by itself. When there is one, the gear at the bottom of the sidebar gets a dot. Click it to see what's new, then choose **Update and restart**. Your tasks stay, and your Mac may ask to let Playbook use your keychain (see below). Every change is listed in the [changelog](CHANGELOG.md).
+Playbook looks for new versions by itself. When there is one, the gear at the top right gets a dot. Click it to see what's new, then choose **Update and restart**. Your tasks stay, and your Mac may ask to let Playbook use your keychain (see below). Every change is listed in the [changelog](CHANGELOG.md).
 
-If you have version 0.1.0, which has no gear, do it by hand once: quit Playbook, download the newest version, and drag it into Applications, replacing the old one.
+If you have version 0.3.2 or older, do it by hand once, as those can't reach updates from every network: quit Playbook, download the newest version, and drag it into Applications, replacing the old one.
 
 Once you have a recovery key, versions before 0.3.0 stop syncing until you update them. Nothing in them is lost.
 
