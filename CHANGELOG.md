@@ -2,6 +2,21 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.3.0 - 2026-12-22
+
+### New
+
+- Only you can read what you write. Titles, notes, comments, and the names of
+  categories and sections are locked on your Mac before they are sent anywhere.
+- A recovery key, which opens your tasks on another Mac. Save it somewhere safe: if
+  you lose it and your Mac, nobody can get your tasks back. Settings can show it
+  again.
+
+### Changed
+
+- Once you have a recovery key, older versions of Playbook stop syncing until they
+  are updated. Nothing in them is lost.
+
 ## 0.2.0 - 2026-12-22
 
 ### New
