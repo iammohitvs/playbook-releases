@@ -2,6 +2,19 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.4.1 - 2026-12-23
+
+### Changed
+
+- When something is missing or mistyped, Playbook says so right beside it.
+
+### Fixed
+
+- Dragging the mouse over the app no longer selects its text.
+- If one task can't be read, the rest of your playbook still opens, and Playbook fetches
+  that task again.
+- Changes made offline just before an update are always sent afterwards.
+
 ## 0.4.0 - 2026-12-22
 
 ### New
