@@ -95,6 +95,12 @@ Tasks can also have notes, comments, and smaller steps to tick off one at a time
 
 At night, the moon at the bottom of the sidebar turns the pages dark.
 
+Too small, or too big? Press <kbd>⌘</kbd> and <kbd>+</kbd> or <kbd>−</kbd> to change the size of everything.
+
+### Today, at the top of your screen
+
+Playbook also keeps an icon in the menu bar, near the clock. Click it to see what is due today and tick it off, without opening the app.
+
 <p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
 
 ## Chapter Four: Being reminded
@@ -119,6 +125,7 @@ Playbook works offline. Everything is saved on your Mac first, and catches up by
 | <kbd>Enter</kbd> | Open a task |
 | <kbd>E</kbd> | Finish a task |
 | <kbd>1</kbd> to <kbd>4</kbd> | Set its priority |
+| <kbd>⌘</kbd> with <kbd>+</kbd>, <kbd>−</kbd> or <kbd>0</kbd> | Make everything bigger, smaller or normal |
 | <kbd>?</kbd> | See all of them |
 
 <p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
