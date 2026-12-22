@@ -2,6 +2,24 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.4.0 - 2026-12-22
+
+### New
+
+- A new design throughout. Today, Upcoming and Board are tabs along the top, with
+  your categories in a row beneath them.
+- Today starts with one thing: First up. Finish it, put it off until tomorrow, or ask
+  for something else.
+- Upcoming is a diary across two pages, and changing week turns the page. All seven
+  days are always in view, and a very full day opens on the facing page.
+- The board has tickets, and each category has a page in its own colour.
+- Settings has a page of its own.
+
+### Changed
+
+- The sidebar has gone, and so has its shortcut, M.
+- The menu bar list and reminders have the new look.
+
 ## 0.3.3 - 2026-12-22
 
 ### Fixed
