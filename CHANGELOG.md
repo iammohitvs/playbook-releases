@@ -2,6 +2,12 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.3.3 - 2026-12-22
+
+### Fixed
+
+- Looking for updates works on networks that can't reach all of GitHub.
+
 ## 0.3.2 - 2026-12-22
 
 ### New
