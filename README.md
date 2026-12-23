@@ -68,7 +68,7 @@ The first time you open it, Playbook shows you what is where, with a few example
 Press <kbd>Q</kbd> anywhere and write the way you would say it. Playbook picks out the date, the priority and the category as you type.
 
 <p align="center">
-  <img src="images/writing.jpg" alt="Writing 'Call Mum every Sunday at 5pm p2 #home', with the date, priority and category picked out" width="55%">
+  <img src="images/writing.jpg" alt="Writing 'Call Mum every Sunday at 5pm p2 #home', with the repeat, priority and category picked out" width="75%">
 </p>
 
 | Write this | And you get |
@@ -80,7 +80,7 @@ Press <kbd>Q</kbd> anywhere and write the way you would say it. Playbook picks o
 | `Water the plants every 3 days after I finish` | The next one counts from when you did it |
 | `Finish essay tomorrow #reading` | Filed under your Reading category |
 
-`p1` is the most important and `p4` the least. If a phrase was only meant as words, click **Keep as words**.
+`p1` is the most important and `p4` the least. If a phrase was only meant as words, click **Keep as words**. Press <kbd>⌘</kbd> <kbd>Enter</kbd> anywhere in the window to add the task.
 
 Tasks can also have notes, comments, and smaller steps to tick off one at a time.
 
@@ -90,18 +90,34 @@ Tasks can also have notes, comments, and smaller steps to tick off one at a time
 
 - **Today** starts with one thing: **First up**. Finish it, put it off until tomorrow, or ask for something else. The rest of the day is underneath, with what is coming up beside it.
 - **Upcoming** is a diary, a week across two pages. Use the arrows to turn the page. If a day is very full, click **more** to open the whole day. Drag a task to another day to move it.
-- **Board** has tickets in stages that you name yourself, such as *Next up* or *Doing*. Drag them from one to another. Drop a ticket on another to make it a subtask, or pull a subtask out to make it a task.
-- **Categories**, such as Home or Work, are in the row under the tabs. Each has its own colour and page. Drop a task on one to file it there.
 
 <p align="center">
-  <img src="images/upcoming.jpg" alt="Upcoming, a week across two pages, with the right-hand page turning" width="90%">
+  <img src="images/upcoming.jpg" alt="Upcoming, a week across two pages, with today marked" width="90%">
 </p>
+
+- **Board** has tickets in stages that you name yourself, such as *Next up* or *Doing*. Drag them from one to another. Drop a ticket on another to make it a subtask, or pull a subtask out to make it a task. Once every task has a stage, **No stage** folds away to a slim strip at the side.
 
 <p align="center">
-  <img src="images/board.jpg" alt="The Board, with a ticket about to become a subtask of another" width="90%">
+  <img src="images/board.jpg" alt="The Board, with a ticket about to become a subtask of another, and No stage folded away" width="90%">
 </p>
 
-At night, the moon at the top right turns the pages dark.
+### Categories
+
+Categories, such as Home or Work, are in the row under the tabs. Each has its own page, and its own colour from the 24 there are. Drop a task on one to file it there.
+
+<p align="center">
+  <img src="images/colours.jpg" alt="Making a category, with 24 colours to choose from" width="60%">
+</p>
+
+**All categories**, at the left of that row, puts them side by side. It works just like the board: drag a task to another category, or onto another task to make it a subtask.
+
+<p align="center">
+  <img src="images/categories.jpg" alt="All categories side by side at night, each in its own colour" width="90%">
+</p>
+
+### Day and night, big and small
+
+The moon at the top right turns the pages dark, as in the picture above, and the sun turns them back.
 
 Too small, or too big? Press <kbd>⌘</kbd> and <kbd>+</kbd> or <kbd>−</kbd> to change the size of everything.
 
@@ -127,7 +143,30 @@ Closing Playbook's window is fine, because it keeps running quietly. If you *qui
 
 ## Chapter Five: Away from the internet
 
-Playbook works offline. Everything is saved on your Mac first, and catches up by itself once you are connected again.
+Playbook works offline. Everything is saved on your Mac first, and catches up by itself once you are connected again. The small diamond by your name means it is all synced. When it isn't, words take its place.
+
+<p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
+
+## Chapter Six: Letting an AI help
+
+You can let Claude, or another AI that takes custom connectors, look after your tasks. Then you can ask it things like *"What's on today?"* or *"Move everything from Friday to Monday."*
+
+1. In Playbook, open **Settings**, go to **Connect an AI** and copy the address.
+2. In your AI's settings, add a custom connector and paste the address.
+3. Your browser opens to sign in with GitHub. Use the same account as in Playbook.
+4. Go back to Playbook, which asks whether to allow it. Press **Allow**.
+
+<p align="center">
+  <img src="images/connect.jpg" alt="Playbook asking whether Claude may use your tasks, with Don't allow and Allow" width="60%">
+</p>
+
+It can find, add, change, finish and delete tasks, and look after subtasks, comments, reminders, categories and stages. It can't see anything you have deleted, clear everything, or touch your settings, your account or your recovery key.
+
+**If it deletes something, you can't bring it back**, so read what it asks before you agree.
+
+Connecting an AI is up to you, and it changes [who can read your tasks](#questions). To stop, press **Disconnect** in the same part of Settings.
+
+> **Using ChatGPT?** OpenAI only offers custom connectors like this one on its Business, Enterprise and Edu plans, on the web.
 
 <p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
 
@@ -136,7 +175,9 @@ Playbook works offline. Everything is saved on your Mac first, and catches up by
 | Press | To |
 |---|---|
 | <kbd>Q</kbd> | Write a new task |
+| <kbd>⌘</kbd> <kbd>Enter</kbd> | Add the task you are writing |
 | <kbd>G</kbd> then <kbd>T</kbd>, <kbd>U</kbd> or <kbd>B</kbd> | Go to Today, Upcoming or Board |
+| <kbd>G</kbd> then <kbd>C</kbd> | See all categories |
 | <kbd>J</kbd> and <kbd>K</kbd> | Move down and up |
 | <kbd>Enter</kbd> | Open a task |
 | <kbd>E</kbd> | Finish a task |
@@ -159,7 +200,9 @@ Once you have a recovery key, versions before 0.3.0 stop syncing until you updat
 The keychain is where your Mac keeps passwords safe, and Playbook keeps your sign-in and recovery key there. A first installation usually doesn't ask. After an update, or if you have had Playbook before, your Mac may ask whether the new copy can use the old one's sign-in. If the message names Playbook and `com.playbook.desktop`, enter your Mac's password and click **Always Allow**. Playbook never sees that password.
 
 **Who can read my tasks?**
-Only you. Titles, notes, comments, and the names of your categories and stages are locked on your Mac before they are sent anywhere, with a key that never leaves it. Not even the person who runs Playbook can read them.
+Only you, unless you connect an AI. Titles, notes, comments, and the names of your categories and stages are locked on your Mac before they are sent anywhere, with a key that only your Macs have. Not even the person who runs Playbook can read them.
+
+**If you connect an AI**, that changes. It gets its own locked copy of the key. While it is working, Playbook's server unlocks your tasks to answer it, and the company behind the AI sees whatever it reads. Disconnecting deletes that copy.
 
 The server can still see dates, priorities, what is finished, and your public GitHub details, because it needs them to keep your Macs in step. The copy on your own Mac isn't locked, so look after your Mac's password.
 
@@ -170,7 +213,10 @@ If you still have Playbook on a Mac, open Settings and choose **Recovery key** t
 On your Mac, and locked on Playbook's server so they are there when you sign in on another Mac.
 
 **What happens to tasks I delete?**
-They disappear from the app, but a hidden copy stays on the server, locked like everything else.
+They disappear from the app, and a connected AI can't see them either. A hidden copy stays on the server, locked like everything else.
+
+**Can I start again from nothing?**
+Yes. In Settings, under **Start afresh**, choose **Clear everything**. It clears every task, category and stage at once, and you can't undo it.
 
 **How do I remove Playbook?**
 Quit it and drag it from Applications to the Trash.
