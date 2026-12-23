@@ -2,6 +2,18 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.4.3 - 2026-12-23
+
+### New
+
+- Start afresh: Settings has a button that clears every task, category and stage at
+  once. It asks first, as you can't undo it.
+
+### Changed
+
+- Playbook's code has been rewritten in TypeScript, which catches more mistakes before
+  they reach you. Everything looks and works as it did.
+
 ## 0.4.2 - 2026-12-23
 
 ### New
