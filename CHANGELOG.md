@@ -2,6 +2,28 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.1 - 2026-12-23
+
+### New
+
+- See all your categories side by side, like the board: press All categories, to the left
+  of your categories. Drag tasks between them, or onto each other to make subtasks.
+- Many more colours for categories: 24 instead of 9.
+- When every task on the board has a stage, No stage folds away to a slim strip. Drop a
+  task on it to take it out of its stage.
+
+### Changed
+
+- The top bar is neater, with everything in line and evenly spaced. A small diamond by
+  your name means everything is synced.
+- A connected AI never sees what you have deleted, and can't bring it back.
+
+### Fixed
+
+- Command and Enter adds a task from anywhere in its window, not only while you are typing.
+- The board no longer jumps sideways now and then while you drag a task.
+- Playbook's name no longer crowds the window's buttons when you make everything smaller.
+
 ## 0.5.0 - 2026-12-23
 
 ### New
