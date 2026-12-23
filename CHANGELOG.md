@@ -2,6 +2,18 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.0 - 2026-12-23
+
+### New
+
+- Connect an AI: let Claude, or another AI that can add custom connectors, look after
+  your tasks. It can find, add, change and finish them, and look after subtasks,
+  reminders, categories and stages. Settings has the address to give it.
+- Nothing connects until you press Allow in Playbook, and you can disconnect an AI in
+  Settings at any time. It can't clear everything, or change your settings or account.
+- Your tasks stay encrypted. While a connected AI is using them, Playbook's server
+  unlocks them to answer it, and the AI's company sees what it reads.
+
 ## 0.4.3 - 2026-12-23
 
 ### New
