@@ -2,6 +2,21 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.4.2 - 2026-12-23
+
+### New
+
+- Drop a task on another on the board to make it a subtask, or pull a subtask out to
+  make it a task. Its notes, date and comments are kept, and you can undo it.
+- See your year: press your name for a map of how many tasks you finished each day.
+- New here? Playbook shows you around, with a few example tasks to try things on.
+  Settings has a button to see the tour again.
+
+### Changed
+
+- The board's sections are now called stages.
+- Syncing is quicker for people with a lot of tasks.
+
 ## 0.4.1 - 2026-12-23
 
 ### Changed
