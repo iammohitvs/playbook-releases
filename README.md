@@ -57,6 +57,10 @@ Playbook then shows you a **recovery key**. It is what keeps your tasks private:
 
 Type its last four characters to show you have it, and your playbook opens.
 
+### A look around
+
+The first time you open it, Playbook shows you what is where, with a few example tasks to try things on. The last card clears them away. You can see it again from **Settings**.
+
 <p align="center">◆ &nbsp; ◇ &nbsp; ◆</p>
 
 ## Chapter Two: Writing things down
@@ -86,7 +90,7 @@ Tasks can also have notes, comments, and smaller steps to tick off one at a time
 
 - **Today** starts with one thing: **First up**. Finish it, put it off until tomorrow, or ask for something else. The rest of the day is underneath, with what is coming up beside it.
 - **Upcoming** is a diary, a week across two pages. Use the arrows to turn the page. If a day is very full, click **more** to open the whole day. Drag a task to another day to move it.
-- **Board** has tickets in columns that you name yourself, such as *Next up* or *Doing*. Drag them from one to another.
+- **Board** has tickets in stages that you name yourself, such as *Next up* or *Doing*. Drag them from one to another. Drop a ticket on another to make it a subtask, or pull a subtask out to make it a task.
 - **Categories**, such as Home or Work, are in the row under the tabs. Each has its own colour and page. Drop a task on one to file it there.
 
 <p align="center">
@@ -94,12 +98,20 @@ Tasks can also have notes, comments, and smaller steps to tick off one at a time
 </p>
 
 <p align="center">
-  <img src="images/board.jpg" alt="The Board, with tickets in columns" width="90%">
+  <img src="images/board.jpg" alt="The Board, with a ticket about to become a subtask of another" width="90%">
 </p>
 
 At night, the moon at the top right turns the pages dark.
 
 Too small, or too big? Press <kbd>⌘</kbd> and <kbd>+</kbd> or <kbd>−</kbd> to change the size of everything.
+
+### Your year
+
+Press your name at the top right to see how many tasks you finished on each day of the last year.
+
+<p align="center">
+  <img src="images/year.jpg" alt="Your year: a square for each day, darker the more tasks were finished" width="75%">
+</p>
 
 ### Today, at the top of your screen
 
@@ -147,7 +159,7 @@ Once you have a recovery key, versions before 0.3.0 stop syncing until you updat
 The keychain is where your Mac keeps passwords safe, and Playbook keeps your sign-in and recovery key there. A first installation usually doesn't ask. After an update, or if you have had Playbook before, your Mac may ask whether the new copy can use the old one's sign-in. If the message names Playbook and `com.playbook.desktop`, enter your Mac's password and click **Always Allow**. Playbook never sees that password.
 
 **Who can read my tasks?**
-Only you. Titles, notes, comments, and the names of your categories and sections are locked on your Mac before they are sent anywhere, with a key that never leaves it. Not even the person who runs Playbook can read them.
+Only you. Titles, notes, comments, and the names of your categories and stages are locked on your Mac before they are sent anywhere, with a key that never leaves it. Not even the person who runs Playbook can read them.
 
 The server can still see dates, priorities, what is finished, and your public GitHub details, because it needs them to keep your Macs in step. The copy on your own Mac isn't locked, so look after your Mac's password.
 
