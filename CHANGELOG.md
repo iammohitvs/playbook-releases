@@ -2,6 +2,34 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.2 - 2026-12-24
+
+### New
+
+- Sign in with Google, or with GitHub as before.
+- Connect Google and GitHub to the same playbook: in Settings, under Accounts. Then either
+  one opens it. Do this before signing in with the other, or that starts a new playbook.
+- Connecting an AI lets you choose between them too.
+- Put reminders in Google Calendar, so your phone can tell you as well. Press the calendar
+  beside a reminder. Connect it once in Settings, and it works on all your Macs.
+- Finish everything for a day, and there is confetti.
+- See finished tasks on the board and on All categories: tick Show completed tasks, at the
+  top right.
+
+### Changed
+
+- Settings shows your accounts near the top, and Sign out is there too.
+
+### Fixed
+
+- A page always opens at its top, however far down the last one was scrolled.
+- "Every night at 10", "at 8 tonight" and "tomorrow evening at 6" mean what they say, and
+  "2-4pm" and "Friday 15th" are understood.
+- A task's time is its earliest reminder that day, so removing it never removes another.
+- Changes waiting to be sent are safe even if Playbook's host is having trouble.
+- Finishing an old repeating task again doesn't start it a second time.
+- Undoing a subtask made into a task no longer leaves a copy on your other Macs.
+
 ## 0.5.1 - 2026-12-23
 
 ### New
