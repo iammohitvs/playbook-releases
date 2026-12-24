@@ -121,6 +121,12 @@ Categories, such as Home or Work, are in the row under the tabs. Each has its ow
 
 The moon at the top right turns the pages dark, as in the picture above, and the sun turns them back.
 
+Want a different book altogether? In **Settings**, under **Appearance**, choose **Game Plan**: a coach's whiteboard by day, and a chalkboard at night. You can have one theme for light and another for dark, and your choice follows you to your other Macs.
+
+<p align="center">
+  <img src="images/themes.jpg" alt="Today in the Game Plan theme, as a whiteboard by day and a chalkboard at night" width="90%">
+</p>
+
 Too small, or too big? Press <kbd>⌘</kbd> and <kbd>+</kbd> or <kbd>−</kbd> to change the size of everything.
 
 ### Your year
@@ -166,7 +172,7 @@ You can let Claude, or another AI that takes custom connectors, look after your 
   <img src="images/connect.jpg" alt="Playbook asking whether Claude may use your tasks, with Don't allow and Allow" width="60%">
 </p>
 
-It can find, add, change, finish and delete tasks, and look after subtasks, comments, reminders, categories and stages. It can't see anything you have deleted, clear everything, or touch your settings, your account or your recovery key.
+It can find, add, change, finish and delete tasks, and look after subtasks, comments, reminders, categories and stages. It can also put reminders in Google Calendar, if you have connected that. It can't see anything you have deleted, clear everything, or touch your settings, your account or your recovery key.
 
 **If it deletes something, you can't bring it back**, so read what it asks before you agree.
 
