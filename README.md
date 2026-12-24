@@ -121,10 +121,19 @@ Categories, such as Home or Work, are in the row under the tabs. Each has its ow
 
 The moon at the top right turns the pages dark, as in the picture above, and the sun turns them back.
 
-Want a different book altogether? In **Settings**, under **Appearance**, choose **Game Plan**: a coach's whiteboard by day, and a chalkboard at night. You can have one theme for light and another for dark, and your choice follows you to your other Macs.
+Want a different book altogether? There are six to choose from in **Settings**, under **Appearance**, and each has a light and a dark side:
+
+- **First Edition**, the old printed book you start with
+- **Composition**, a marbled school notebook marked in red pencil
+- **Field Book**, a surveyor's pocket book in kraft paper
+- **Blueprint**, a drawing pad by day and a real blueprint at night
+- **Game Plan**, a coach's whiteboard, and a chalkboard at night
+- **Washi**, a stitched Japanese notebook
+
+You can have one for light and another for dark, and your choice follows you to your other Macs.
 
 <p align="center">
-  <img src="images/themes.jpg" alt="Today in the Game Plan theme, as a whiteboard by day and a chalkboard at night" width="90%">
+  <img src="images/themes.jpg" alt="Today in five of the themes: Composition, Field Book, Blueprint, Game Plan, and Washi by day and by night" width="90%">
 </p>
 
 Too small, or too big? Press <kbd>⌘</kbd> and <kbd>+</kbd> or <kbd>−</kbd> to change the size of everything.
