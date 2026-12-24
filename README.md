@@ -24,7 +24,7 @@
 
 ## Chapter One: Getting your copy
 
-You need a Mac with an Apple chip (M1 or later) on macOS 13.3 or later, and a GitHub account to sign in with.
+You need a Mac with an Apple chip (M1 or later) on macOS 13.3 or later, and a Google or GitHub account to sign in with.
 
 1. [Download Playbook](https://github.com/iammohitvs/playbook-releases/releases/latest/download/Playbook.dmg) and open the file.
 2. Drag **Playbook** onto **Applications**.
@@ -45,7 +45,9 @@ You only do this once for each version you install.
 
 ### Signing in
 
-Click to sign in and your browser opens GitHub. Approve it, then go back to Playbook. It only sees your public GitHub details, never your code.
+Choose Google or GitHub, and your browser opens. Approve it, then go back to Playbook. It only learns who you are: your name, picture, and your email address from Google or your username from GitHub.
+
+Want to use both? **Connect the second one from Settings, under Accounts**, before you ever sign in with it. Then either one opens the same tasks.
 
 If your Mac then asks to let Playbook use your keychain, enter your Mac's password and click **Always Allow**. That is how it remembers you. [More about this](#questions).
 
@@ -95,7 +97,7 @@ Tasks can also have notes, comments, and smaller steps to tick off one at a time
   <img src="images/upcoming.jpg" alt="Upcoming, a week across two pages, with today marked" width="90%">
 </p>
 
-- **Board** has tickets in stages that you name yourself, such as *Next up* or *Doing*. Drag them from one to another. Drop a ticket on another to make it a subtask, or pull a subtask out to make it a task. Once every task has a stage, **No stage** folds away to a slim strip at the side.
+- **Board** has tickets in stages that you name yourself, such as *Next up* or *Doing*. Drag them from one to another. Drop a ticket on another to make it a subtask, or pull a subtask out to make it a task. Once every task has a stage, **No stage** folds away to a slim strip at the side. Tick **Show completed tasks**, at the top right, to see what you have finished in each stage.
 
 <p align="center">
   <img src="images/board.jpg" alt="The Board, with a ticket about to become a subtask of another, and No stage folded away" width="90%">
@@ -109,7 +111,7 @@ Categories, such as Home or Work, are in the row under the tabs. Each has its ow
   <img src="images/colours.jpg" alt="Making a category, with 24 colours to choose from" width="60%">
 </p>
 
-**All categories**, at the left of that row, puts them side by side. It works just like the board: drag a task to another category, or onto another task to make it a subtask.
+**All categories**, at the left of that row, puts them side by side. It works just like the board: drag a task to another category, or onto another task to make it a subtask. It can show completed tasks too.
 
 <p align="center">
   <img src="images/categories.jpg" alt="All categories side by side at night, each in its own colour" width="90%">
@@ -141,6 +143,10 @@ When a reminder is due, a slip of paper slides into the corner of your screen. C
 
 Closing Playbook's window is fine, because it keeps running quietly. If you *quit* it, reminders wait until you open it again.
 
+Want your phone to tell you as well? Press the small Google Calendar icon beside a reminder. The first time, it takes you to Settings to connect Google Calendar. Reminders go in a calendar of their own, called Playbook, and move, change and disappear along with your tasks.
+
+And when you finish the last task for a day, watch the edges of the window.
+
 ## Chapter Five: Away from the internet
 
 Playbook works offline. Everything is saved on your Mac first, and catches up by itself once you are connected again. The small diamond by your name means it is all synced. When it isn't, words take its place.
@@ -153,7 +159,7 @@ You can let Claude, or another AI that takes custom connectors, look after your 
 
 1. In Playbook, open **Settings**, go to **Connect an AI** and copy the address.
 2. In your AI's settings, add a custom connector and paste the address.
-3. Your browser opens to sign in with GitHub. Use the same account as in Playbook.
+3. Your browser opens to sign in. Use an account that opens your Playbook.
 4. Go back to Playbook, which asks whether to allow it. Press **Allow**.
 
 <p align="center">
@@ -200,11 +206,15 @@ Once you have a recovery key, versions before 0.3.0 stop syncing until you updat
 The keychain is where your Mac keeps passwords safe, and Playbook keeps your sign-in and recovery key there. A first installation usually doesn't ask. After an update, or if you have had Playbook before, your Mac may ask whether the new copy can use the old one's sign-in. If the message names Playbook and `com.playbook.desktop`, enter your Mac's password and click **Always Allow**. Playbook never sees that password.
 
 **Who can read my tasks?**
-Only you, unless you connect an AI. Titles, notes, comments, and the names of your categories and stages are locked on your Mac before they are sent anywhere, with a key that only your Macs have. Not even the person who runs Playbook can read them.
+Only you, unless you connect an AI or Google Calendar. Titles, notes, comments, and the names of your categories and stages are locked on your Mac before they are sent anywhere, with a key that only your Macs have. Not even the person who runs Playbook can read them.
 
 **If you connect an AI**, that changes. It gets its own locked copy of the key. While it is working, Playbook's server unlocks your tasks to answer it, and the company behind the AI sees whatever it reads. Disconnecting deletes that copy.
 
-The server can still see dates, priorities, what is finished, and your public GitHub details, because it needs them to keep your Macs in step. The copy on your own Mac isn't locked, so look after your Mac's password.
+The server can still see dates, priorities, what is finished, and who you are at Google or GitHub, because it needs them to keep your Macs in step.
+
+**If you add a reminder to Google Calendar**, that task's title passes through the server to Google. The server doesn't keep it. The [privacy policy](https://playbook.mohitvs.com/privacy) says the rest.
+
+The copy on your own Mac isn't locked, so look after your Mac's password.
 
 **What if I lose my recovery key?**
 If you still have Playbook on a Mac, open Settings and choose **Recovery key** to see it again. If you have lost both the key and every Mac that has it, your tasks can't be opened again by anyone.
