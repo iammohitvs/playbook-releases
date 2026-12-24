@@ -2,6 +2,21 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.4 - 2026-12-24
+
+### New
+
+- Four more themes, each light and dark, and each with its own opening book. Choose them in
+  Settings, under Appearance.
+- Composition is a marbled school notebook, marked in red pencil.
+- Field Book is a surveyor's pocket book in kraft paper.
+- Blueprint is a drawing pad by day and a real blueprint at night.
+- Washi is a stitched Japanese notebook.
+
+### Fixed
+
+- In Game Plan, the name at the top no longer crowds the icons in a small window made bigger.
+
 ## 0.5.3 - 2026-12-24
 
 ### New
