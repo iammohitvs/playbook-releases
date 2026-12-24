@@ -2,6 +2,20 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.3 - 2026-12-24
+
+### New
+
+- Themes. Game Plan turns Playbook into a coach's whiteboard, and a chalkboard at night. Choose
+  it in Settings, under Appearance, for light, dark or both. It follows you to your other Macs.
+- A connected AI can put reminders in Google Calendar and take them out, and look up what you
+  finished and when.
+
+### Changed
+
+- Pressing the Google Calendar icon tells you once the reminder is really there, or that it
+  was taken out. If Google can't be reached, it says that it will be done later.
+
 ## 0.5.2 - 2026-12-24
 
 ### New
