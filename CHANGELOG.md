@@ -2,6 +2,24 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.5 - 2026-12-26
+
+### New
+
+- Attach GitHub issues to a task, and read them without leaving Playbook. Search for one or paste
+  its link, and it opens down the side of the window in your theme, with its comments. Connect
+  GitHub in Settings, where you choose which repositories Playbook can see. It can only read
+  issues, and only your Mac ever sees them.
+
+### Changed
+
+- A category with years of finished tasks opens quickly. It lists the newest 25, with a button
+  to show more, as the boards do.
+
+### Fixed
+
+- Showing more finished tasks with the keyboard moves on to them, rather than back to the top.
+
 ## 0.5.4 - 2026-12-24
 
 ### New
