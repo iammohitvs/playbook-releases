@@ -60,6 +60,7 @@ Six notebooks, each by day and by night. Not six colours: each has its own lette
 - **Nobody else can read it.** What you write is locked on your Mac before it goes anywhere.
 - **It works offline.** On a train, up a hill, in a bad hotel. It catches up later.
 - **It speaks up on time.** A slip of paper in the corner, today in your menu bar, and Google Calendar if you want your phone to tell you too.
+- **It brings your GitHub issues.** Attach one to a task and read it there, comments and all. It can only read issues, and never your code.
 - **It takes orders from your AI.** Connect Claude and say "move everything from Friday to Monday".
 - **It's free,** with no adverts.
 
@@ -89,7 +90,7 @@ Your Mac may also ask to let Playbook use your keychain, which is where your sig
 
 Only you. Titles, notes, comments, and the names of your categories and stages are locked with a key that only your Macs have. The server can still see dates, priorities, what is finished, and who you are at Google or GitHub, because it needs them to keep your Macs in step.
 
-That changes only if you ask it to. If you connect an AI, the server unlocks your tasks while the AI is using them, and the company behind it sees what it reads. If you add a reminder to Google Calendar, that task's title goes to Google. You can undo both in Settings. The [privacy policy](https://playbook.mohitvs.com/privacy) says the rest.
+That changes only if you ask it to. If you connect an AI, the server unlocks your tasks while the AI is using them, and the company behind it sees what it reads. If you add a reminder to Google Calendar, that task's title goes to Google. You can undo both in Settings. GitHub issues go straight from GitHub to your Mac, so the server never sees them. The [privacy policy](https://playbook.mohitvs.com/privacy) says the rest.
 </details>
 
 <details>
@@ -104,6 +105,13 @@ Sign in with one, then connect the other in **Settings**, under **Accounts**. Do
 <br>
 
 If Playbook is still on a Mac of yours, Settings will show it to you again. If you have lost both the key and every Mac that has it, nobody can open your tasks.
+</details>
+
+<details>
+<summary><b>How do I attach a GitHub issue?</b></summary>
+<br>
+
+Open a task and press **Attach an issue**. The first time, it asks you to connect GitHub and choose which repositories Playbook can see. Then search, or paste a link. Playbook can't change anything on GitHub, and pull requests aren't there yet.
 </details>
 
 <details>
