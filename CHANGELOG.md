@@ -2,6 +2,24 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.6 - 2026-12-26
+
+### New
+
+- Use Playbook from the terminal. Type playbook add "Pay rent tomorrow p1" to add a task. Other
+  commands list, edit, finish and delete tasks, and look after subtasks, comments, reminders,
+  categories and stages. Install it in Settings, under The terminal, then type playbook help.
+- Bring your tasks over from Todoist, TickTick or another app. Settings has a prompt to give your
+  own AI, which moves them for you. The tour asks new people if they want to see it.
+
+### Changed
+
+- A task opens beside the page and not over it, so you can click through one after another. The
+  page makes room, and you can still drag, tick and write while one is open. New tasks,
+  categories and GitHub issues open there too. Escape or the X closes it.
+- A new task you haven't finished is kept if you click on something else.
+- An AI you connect can look for tasks by priority, and see all of a long list.
+
 ## 0.5.5 - 2026-12-26
 
 ### New
