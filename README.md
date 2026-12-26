@@ -55,6 +55,16 @@ Six notebooks, each by day and by night. Not six colours: each has its own lette
   </tr>
 </table>
 
+Click a task and it opens beside the page, which makes room. Click another, and another. There is nothing to close in between.
+
+<p align="center">
+  <img src="images/beside.jpg" alt="Today in Field Book, with a task open beside it" width="85%">
+</p>
+
+## 4. Bring the old pile along
+
+Coming from Todoist, TickTick or anywhere else? **Settings** has a prompt for your own AI. Connect it to both apps, paste that, and it moves what you still have to do. It moves five first, so you can see how they came out, and your old app stays as it is.
+
 ## And the quiet parts
 
 - **Nobody else can read it.** What you write is locked on your Mac before it goes anywhere.
@@ -62,6 +72,7 @@ Six notebooks, each by day and by night. Not six colours: each has its own lette
 - **It speaks up on time.** A slip of paper in the corner, today in your menu bar, and Google Calendar if you want your phone to tell you too.
 - **It brings your GitHub issues.** Attach one to a task and read it there, comments and all. It can only read issues, and never your code.
 - **It takes orders from your AI.** Connect Claude and say "move everything from Friday to Monday".
+- **It works from the terminal.** `playbook add "Pay rent tomorrow p1"`, `playbook today`, `playbook done rent`, and nearly everything else the app does.
 - **It's free,** with no adverts.
 
 ## Getting your copy
@@ -119,6 +130,32 @@ Open a task and press **Attach an issue**. The first time, it asks you to connec
 <br>
 
 In **Settings**, under **Connect an AI**, copy the address. Add it to your AI as a custom connector, sign in when your browser opens, then press **Allow** in Playbook. What it deletes can't be brought back, so read what it asks before you agree.
+</details>
+
+<details>
+<summary><b>How do I move from Todoist or TickTick?</b></summary>
+<br>
+
+You need an AI that takes custom connectors, such as Claude. Connect it to Playbook as above, and to your old app too: Todoist and TickTick both have a connector. For any other app, export your tasks and give it the file. Then copy the prompt from **Settings**, under **Moving from another app**, and paste it.
+
+Finished tasks and attached files stay behind. The company behind the AI sees the tasks it moves.
+</details>
+
+<details>
+<summary><b>How do I use it from the terminal?</b></summary>
+<br>
+
+In **Settings**, under **The terminal**, press **Install the command**. Your Mac may ask for its password. Then:
+
+```bash
+playbook add "Pay rent tomorrow at 9am p1 #home"
+playbook today
+playbook list "#home p1"
+playbook done rent
+playbook help
+```
+
+Add `--json` to any of them for something a script can read. It talks to the app on your Mac, and opens it if it is closed, so it works offline and your tasks stay as private as they were.
 </details>
 
 <details>
