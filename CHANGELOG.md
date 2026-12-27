@@ -2,6 +2,25 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.7 - 2026-12-27
+
+### New
+
+- Profiles, to keep work, home and trips apart. Each has its own tasks, categories and stages, and
+  you switch between them at the top right. Each has its own theme too, so you can tell which one is
+  open. Make up to five, each with a name of its own,
+  rename them, and delete one with a moment to undo it. What you have now is in your first.
+- Move a task to another profile from the task itself. It leaves its category and stage behind.
+- Reminders ring for every profile and say which one they are from. Your year counts them all.
+- An AI you connect can use every profile, and so can the playbook command: type
+  playbook help profile.
+
+### Changed
+
+- Clear everything clears every profile. The profiles themselves stay.
+- In a small window your name at the top gets shorter instead of disappearing.
+- Update Playbook on all your Macs. One that is older shows only your first profile until then.
+
 ## 0.5.6 - 2026-12-26
 
 ### New
