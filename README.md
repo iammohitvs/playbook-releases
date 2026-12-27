@@ -61,7 +61,11 @@ Click a task and it opens beside the page, which makes room. Click another, and 
   <img src="images/beside.jpg" alt="Today in Field Book, with a task open beside it" width="85%">
 </p>
 
-## 4. Bring the old pile along
+## 4. Keep work out of the weekend
+
+Make a **profile** for work, one for home, one for the band. Each has its own tasks, categories, board and theme, so a glance tells you which one you're in. Switch at the top right. You can have five, and reminders ring for all of them.
+
+## 5. Bring the old pile along
 
 Coming from Todoist, TickTick or anywhere else? **Settings** has a prompt for your own AI. Connect it to both apps, paste that, and it moves what you still have to do. It moves five first, so you can see how they came out, and your old app stays as it is.
 
@@ -99,9 +103,9 @@ Your Mac may also ask to let Playbook use your keychain, which is where your sig
 <summary><b>Who can read my tasks, exactly?</b></summary>
 <br>
 
-Only you. Titles, notes, comments, and the names of your categories and stages are locked with a key that only your Macs have. The server can still see dates, priorities, what is finished, and who you are at Google or GitHub, because it needs them to keep your Macs in step.
+Only you. Titles, notes, comments, and the names of your categories, stages and profiles are locked with a key that only your Macs have. The server can still see dates, priorities, what is finished, which tasks share a profile, and who you are at Google or GitHub, because it needs them to keep your Macs in step.
 
-That changes only if you ask it to. If you connect an AI, the server unlocks your tasks while the AI is using them, and the company behind it sees what it reads. If you add a reminder to Google Calendar, that task's title goes to Google. You can undo both in Settings. GitHub issues go straight from GitHub to your Mac, so the server never sees them. The [privacy policy](https://playbook.mohitvs.com/privacy) says the rest.
+That changes only if you ask it to. If you connect an AI, the server unlocks your tasks, in every profile, while the AI is using them, and the company behind it sees what it reads. If you add a reminder to Google Calendar, that task's title goes to Google. You can undo both in Settings. GitHub issues go straight from GitHub to your Mac, so the server never sees them. The [privacy policy](https://playbook.mohitvs.com/privacy) says the rest.
 </details>
 
 <details>
@@ -130,6 +134,15 @@ Open a task and press **Attach an issue**. The first time, it asks you to connec
 <br>
 
 In **Settings**, under **Connect an AI**, copy the address. Add it to your AI as a custom connector, sign in when your browser opens, then press **Allow** in Playbook. What it deletes can't be brought back, so read what it asks before you agree.
+</details>
+
+<details>
+<summary><b>Can I keep work and home apart?</b></summary>
+<br>
+
+Yes, with profiles. Press the arrow beside your name at the top right, then **New profile**, and give it a name and a theme. Your accounts and settings are the same in all of them. You can move a task from one to another, and undo deleting a profile for a moment, in case you didn't mean it.
+
+Update Playbook on all your Macs. One older than 0.5.7 only shows your first profile.
 </details>
 
 <details>
