@@ -2,6 +2,28 @@
 
 What changed in each version of Playbook, newest first.
 
+## 0.5.8 - 2027-01-02
+
+### New
+
+- Click Playbook at the top left to go to Today.
+
+### Fixed
+
+- Signing out isn't undone by a recovery key that is saved at the same moment.
+- If something can't be saved to your Mac, it is saved along with your next change, so nothing is
+  missing after a restart.
+- If your tasks can't be opened, Playbook says so and you can try again. It was a blank page before.
+- It says Synced only once the server has answered.
+- A change to a task that was deleted on another device says so, rather than vanishing.
+- Something else no longer jumps ahead when you add a task.
+- Long comments wrap.
+
+### Changed
+
+- If a version is ever too old to sync, it says Update needed, and keeps your changes until then.
+- Choose light or dark in Settings with the arrow keys.
+
 ## 0.5.7 - 2026-12-27
 
 ### New
