@@ -1,7 +1,7 @@
 <h1 align="center">What's the play?</h1>
 
 <p align="center">
-  <b>Playbook</b> is a to-do app for your Mac that gets your whole day down to one thing.<br>
+  <b>Playbook</b> is a to-do app for your Mac and your phone that gets your whole day down to one thing.<br>
   Do it, cross it off, ask for the next.
 </p>
 
@@ -9,6 +9,8 @@
   <a href="https://playbook.mohitvs.com"><b>Try it in your browser</b></a>
   &nbsp;◆&nbsp;
   <a href="https://github.com/iammohitvs/playbook-releases/releases/latest/download/Playbook.dmg"><b>Download for Mac</b></a>
+  &nbsp;◆&nbsp;
+  <a href="https://playbook.mohitvs.com/phone"><b>Put it on your phone</b></a>
 </p>
 
 <p align="center">
@@ -71,15 +73,17 @@ Coming from Todoist, TickTick or anywhere else? **Settings** has a prompt for yo
 
 ## And the quiet parts
 
-- **Nobody else can read it.** What you write is locked on your Mac before it goes anywhere.
+- **Nobody else can read it.** What you write is locked on your Mac or phone before it goes anywhere.
 - **It works offline.** On a train, up a hill, in a bad hotel. It catches up later.
-- **It speaks up on time.** A slip of paper in the corner, today in your menu bar, and Google Calendar if you want your phone to tell you too.
+- **It speaks up on time.** A slip of paper in the corner, today in your menu bar, and a ring on your phone once you let it. Google Calendar too, if you like.
 - **It brings your GitHub issues.** Attach one to a task and read it there, comments and all. It can only read issues, and never your code.
 - **It takes orders from your AI.** Connect Claude and say "move everything from Friday to Monday".
 - **It works from the terminal.** `playbook add "Pay rent tomorrow p1"`, `playbook today`, `playbook done rent`, and nearly everything else the app does.
 - **It's free,** with no adverts.
 
 ## Getting your copy
+
+### On your Mac
 
 You need a Mac with an Apple chip (M1 or later), on macOS 13.3 or later.
 
@@ -89,6 +93,15 @@ You need a Mac with an Apple chip (M1 or later), on macOS 13.3 or later.
 4. Sign in with Google or GitHub, and **save the recovery key** it gives you somewhere safe. It is what keeps your tasks private, and nobody can replace it.
 
 After that, a dot on the gear says when there is a new version.
+
+### On your phone
+
+It is a web app, so there is no store. Open **[playbook-app.mohitvs.com](https://playbook-app.mohitvs.com)** on your phone, then:
+
+- **iPhone or iPad:** in Safari, press **Share**, then **Add to Home Screen**.
+- **Android:** press **Add Playbook**, or open your browser's menu and choose **Add to Home screen** or **Install**.
+
+Open it from your home screen, and sign in the same way as on your Mac. It asks for your recovery key once. To have it ring for your reminders, press **Ring on this phone** in its Settings. [Every step, with a code to scan](https://playbook.mohitvs.com/phone).
 
 <details>
 <summary><b>Why does my Mac refuse it?</b></summary>
@@ -103,9 +116,9 @@ Your Mac may also ask to let Playbook use your keychain, which is where your sig
 <summary><b>Who can read my tasks, exactly?</b></summary>
 <br>
 
-Only you. Titles, notes, comments, and the names of your categories, stages and profiles are locked with a key that only your Macs have. The server can still see dates, priorities, what is finished, which tasks share a profile, and who you are at Google or GitHub, because it needs them to keep your Macs in step.
+Only you. Titles, notes, comments, and the names of your categories, stages and profiles are locked with a key that only your devices have. The server can still see dates, priorities, what is finished, which tasks share a profile, and who you are at Google or GitHub, because it needs them to keep your devices in step.
 
-That changes only if you ask it to. If you connect an AI, the server unlocks your tasks, in every profile, while the AI is using them, and the company behind it sees what it reads. If you add a reminder to Google Calendar, that task's title goes to Google. You can undo both in Settings. GitHub issues go straight from GitHub to your Mac, so the server never sees them. The [privacy policy](https://playbook.mohitvs.com/privacy) says the rest.
+That changes only if you ask it to. If you connect an AI, the server unlocks your tasks, in every profile, while the AI is using them, and the company behind it sees what it reads. If you add a reminder to Google Calendar, that task's title goes to Google. You can undo both in Settings. GitHub issues go straight from GitHub to your Mac or phone, so the server never sees them. The [privacy policy](https://playbook.mohitvs.com/privacy) says the rest.
 </details>
 
 <details>
@@ -119,7 +132,7 @@ Sign in with one, then connect the other in **Settings**, under **Accounts**. Do
 <summary><b>What if I lose my recovery key?</b></summary>
 <br>
 
-If Playbook is still on a Mac of yours, Settings will show it to you again. If you have lost both the key and every Mac that has it, nobody can open your tasks.
+If Playbook is still on a Mac or phone of yours, Settings will show it to you again. If you have lost both the key and every device that has it, nobody can open your tasks.
 </details>
 
 <details>
@@ -175,7 +188,7 @@ Add `--json` to any of them for something a script can read. It talks to the app
 <summary><b>Is there a phone app? Windows? Intel?</b></summary>
 <br>
 
-Not yet. A phone app comes first.
+There is a phone app, for iPhone and Android: [here is how to get it](https://playbook.mohitvs.com/phone). It does all that the Mac does but the menu bar and the terminal. Windows and Intel Macs, not yet.
 </details>
 
 <details>
